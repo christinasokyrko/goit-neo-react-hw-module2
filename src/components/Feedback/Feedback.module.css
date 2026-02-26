@@ -1,0 +1,11 @@
+.wrapper {
+  margin-top: 12px;
+  padding: 16px;
+  border-radius: 12px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+}
+
+.item {
+  margin: 6px 0;
+}
